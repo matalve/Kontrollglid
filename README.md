@@ -1,4 +1,21 @@
+<div align="center">
+
+<img src="Kontrollglid/Assets.xcassets/AppIcon.appiconset/icon_256x256@2x.png" width="160" alt="Kontrollglid app icon">
+
 # Kontrollglid
+
+**Windows habits on a Mac: smooth mouse wheel scrolling and PC keyboard shortcuts, from the menu bar.**
+
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-3B5BDB?logo=apple&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-5-2EC4C9?logo=swift&logoColor=white)
+![No telemetry](https://img.shields.io/badge/telemetry-none-2B2A6B)
+[![License: MIT](https://img.shields.io/badge/license-MIT-3B5BDB)](LICENSE)
+
+[Mouse and trackpad](#mouse-and-trackpad) · [Keyboard](#keyboard) · [Permissions](#permissions) · [Build and install](#build-and-install)
+
+</div>
+
+---
 
 A macOS menu bar app for people who are used to Windows. The name is Swedish for "control glide":
 
